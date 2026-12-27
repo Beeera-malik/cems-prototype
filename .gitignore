@@ -1,0 +1,5 @@
+cems_data.json
+certificate_*.txt
+participants.csv
+report.csv
+__pycache__/
